@@ -387,7 +387,7 @@ GameObject:
   m_Component:
   - component: {fileID: 467315223}
   - component: {fileID: 467315221}
-  - component: {fileID: 467315222}
+  - component: {fileID: 467315224}
   m_Layer: 0
   m_Name: Spawner
   m_TagString: Untagged
@@ -420,27 +420,6 @@ MonoBehaviour:
   AutoObjectParentSync: 1
   SyncOwnerTransformWhenParented: 1
   AllowOwnerToParent: 0
---- !u!114 &467315222
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 467315220}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 228386e0f340458686feff733d6a8ce9, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  ShowTopMostFoldoutHeaderGroup: 1
-  pickupPrefab: {fileID: 3914760395184652018, guid: c554efe30bc2c48bdb25e3a30bbd6172, type: 3}
-  spawnPoints:
-  - {x: 1, y: 6, z: 0}
-  - {x: 2, y: 7, z: 0}
-  - {x: 3, y: 7, z: 0}
-  - {x: 4, y: 8, z: 0}
-  SpawnOneMore: 0
-  spawnInterval: 5
 --- !u!4 &467315223
 Transform:
   m_ObjectHideFlags: 0
@@ -456,6 +435,19 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &467315224
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 467315220}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4962e1f2e5a04d6ebf0cdef94a53dc85, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  ShowTopMostFoldoutHeaderGroup: 1
 --- !u!1 &537610604
 GameObject:
   m_ObjectHideFlags: 0
@@ -521,7 +513,7 @@ MonoBehaviour:
   NetworkConfig:
     ProtocolVersion: 0
     NetworkTransport: {fileID: 537610605}
-    PlayerPrefab: {fileID: 0}
+    PlayerPrefab: {fileID: 3914760395184652018, guid: 6a9778e02f7f5415c89a13cc431b62c6, type: 3}
     Prefabs:
       NetworkPrefabsLists:
       - {fileID: 11400000, guid: 78d4963919050474190f380952279872, type: 2}
