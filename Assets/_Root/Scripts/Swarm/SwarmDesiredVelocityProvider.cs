@@ -1,0 +1,24 @@
+using UnityEngine;
+
+namespace _Root.Scripts.Swarm
+{
+    public abstract class SwarmDesiredVelocityProvider : MonoBehaviour
+    {
+        [SerializeField, Range(0f, 5f)] private float weight = 1f;
+
+        public float Weight
+        {
+            get => weight;
+            set => weight = Mathf.Max(0f, value);
+        }
+
+        protected SwarmAgent Agent { get; private set; }
+
+        protected virtual void Awake()
+        {
+            Agent = GetComponent<SwarmAgent>();
+        }
+
+        public abstract Vector3 GetDesiredVelocity();
+    }
+}
